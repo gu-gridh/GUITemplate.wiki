@@ -8,9 +8,17 @@ Add it to your Vue 2 project:
 
 `git submodule add --branch vue-lib https://github.com/CDH-DevTeam/GUITemplate.git lib/GUITemplate`
 
-Configure Vue:
+Edit `package.json`:
 
-`vue.config.js`:
+```json
+  "dependencies": {
+    "cdh-gui-vue": "./lib/GUITemplate",
+  }
+```
+
+Run `yarn install`
+
+Configure the `@gui` alias in `vue.config.js`:
 
 ```js
 module.exports = {
@@ -24,7 +32,7 @@ module.exports = {
 };
 ```
 
-`src/main.js`:
+Import all components in `src/main.js` (then you can use `<Container>` etc without explicitly importing them):
 
 ```js
 import Vue from "vue";
@@ -32,7 +40,7 @@ import cdhGui from "@gui/src/main";
 Vue.use(cdhGui);
 ```
 
-`src/App.js`:
+Import base styles in `src/App.js`:
 
 ```js
 <script>
@@ -40,7 +48,7 @@ import "@gui/src/assets/css/base.css";
 </script>
 ```
 
-`jsconfig.json`
+Add `jsconfig.json` to provide hints for Visual Studio Code:
 
 ```json
 {
