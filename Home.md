@@ -24,7 +24,7 @@ module.exports = {
 };
 ```
 
-`main.js`:
+`src/main.js`:
 
 ```js
 import Vue from "vue";
@@ -32,7 +32,7 @@ import cdhGui from "@gui/src/main";
 Vue.use(cdhGui);
 ```
 
-`App.js`:
+`src/App.js`:
 
 ```js
 <script>
